@@ -1,0 +1,14 @@
+{
+  "owner": {
+    "name": "yhy0",
+    "url": "https://github.com/yhy0"
+  },
+  "name": "audit-skills-security",
+  "description": "AI-powered security auditor for skills — detects prompt injection, data exfiltration, privilege escalation, obfuscation attacks with LLM semantic analysis + deterministic grep scanning and embedded anti-fraud knowledge base",
+  "plugins": [
+    {
+      "name": "audit-skills-security",
+      "source": "./"
+    }
+  ]
+}

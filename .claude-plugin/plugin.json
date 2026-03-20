@@ -1,0 +1,12 @@
+{
+  "name": "audit-skills-security",
+  "description": "AI-powered security auditor for skills — detects prompt injection, data exfiltration, privilege escalation, obfuscation attacks with LLM semantic analysis + deterministic grep scanning and embedded anti-fraud knowledge base",
+  "version": "1.0.0",
+  "author": {
+    "name": "yhy0"
+  },
+  "homepage": "https://github.com/yhy0/audit-skills-security",
+  "repository": "https://github.com/yhy0/audit-skills-security",
+  "license": "MIT",
+  "keywords": ["security", "audit", "skill-safety", "prompt-injection", "anti-fraud", "data-exfiltration", "obfuscation-detection"]
+}
